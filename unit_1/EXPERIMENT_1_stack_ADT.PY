@@ -47,4 +47,3 @@ print("Popped:", s.pop())
 
 s.display()
 
-print("Stack size:", s.size())
